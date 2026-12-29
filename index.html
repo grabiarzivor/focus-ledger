@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Ledger</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">STUDY WORKSPACE</p><h1>Focus Ledger</h1>
+      <p>Plan your tasks and focus on one at a time.</p></header>
+    <section aria-labelledby="timer-heading">
+      <h2 id="timer-heading">Focus timer</h2>
+      <p id="clock" class="clock" role="timer">25:00</p>
+      <label for="duration">Session length</label>
+      <select id="duration"><option value="15">15 minutes</option><option value="25" selected>25 minutes</option><option value="45">45 minutes</option></select>
+      <div class="actions"><button id="start">Start</button><button id="reset" class="secondary">Reset</button></div>
+      <p id="status" role="status"></p>
+    </section>
+    <section aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Tasks</h2>
+      <form id="task-form"><label for="task">New task</label>
+        <div class="entry"><input id="task" maxlength="120" required placeholder="e.g. Review chapter 3"><button>Add</button></div></form>
+      <p id="summary"></p><ul id="tasks"></ul>
+    </section>
+    <footer>Tasks stay in this browser on this device.</footer>
+  </main>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>
